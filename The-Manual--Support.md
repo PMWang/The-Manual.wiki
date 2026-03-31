@@ -12,6 +12,6 @@ The app includes first-aid and safety topics. It is not a substitute for profess
 
 Privacy
 
-See [Privacy information](file:///Users/liuhao/Library/Mobile%20Documents/com~apple~CloudDocs/Documents/5-cursor%E9%A1%B9%E7%9B%AE/Cursor%E9%A1%B9%E7%9B%AE/TheMannal/Store/privacy.html) (summary). The app does not require an account; camera and location are used only for the features described in the app and on the App Store.
+See [Privacy information](https://github.com/PMWang/The-Manual/wiki/The-Manual-Privacy) (summary). The app does not require an account; camera and location are used only for the features described in the app and on the App Store.
 
 © The Manual.

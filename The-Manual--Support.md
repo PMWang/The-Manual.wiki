@@ -1,5 +1,3 @@
-# The Manual Support
-
 The Manual is an offline emergency reference app for iPhone and iPad.
 
 ## Contact

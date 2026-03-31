@@ -1,32 +1,16 @@
-The Manual is an offline emergency reference app for iPhone and iPad.
+The Manual runs entirely on your device.
 
-## Contact
-For questions, bug reports, or feedback, email:
-[lesterliu6@foxmail.com](mailto:lesterliu6@foxmail.com)
-
-## Medical information
-The app includes first-aid and safety topics. It is not a substitute for professional medical advice. Authoritative sources and a full disclaimer are linked inside the app under **Settings → Medical disclaimer & sources**.
-
-## Privacy
-See Privacy information (summary). The app does not require an account; camera and location are used only for the features described in the app and on the App Store.
+No account is required. We do not collect analytics, advertising IDs, or personal health data in this app. Content is bundled offline; we do not operate our own servers for your guides. Location is used only when you open the Offline Position tool, to read coordinates from system services — not sent to us. The camera is used only for the SOS flashlight signal in Tools — not for uploading photos to us. For questions: [lesterliu6@foxmail.com](mailto:lesterliu6@foxmail.com)
 
 ---
 
 <div dir="rtl" align="right">
 
-# دعم The Manual
+# خصوصية The Manual
 
-The Manual هو تطبيق مرجعي للطوارئ يعمل بدون إنترنت لأجهزة iPhone و iPad.
+يعمل The Manual بالكامل على جهازك.
 
-## الاتصال
-للأسئلة، أو الإبلاغ عن الأخطاء، أو الملاحظات، راسلنا عبر البريد الإلكتروني:
-[lesterliu6@foxmail.com](mailto:lesterliu6@foxmail.com)
-
-## المعلومات الطبية
-يتضمن التطبيق موضوعات حول الإسعافات الأولية والسلامة. ولكنه ليس بديلاً عن الاستشارة الطبية المتخصصة. يتم توفير روابط للمصادر الموثوقة وإخلاء المسؤولية الكامل داخل التطبيق ضمن الإعدادات ← إخلاء المسؤولية الطبية والمصادر (Settings → Medical disclaimer & sources).
-
-## الخصوصية
-راجع معلومات الخصوصية (ملخص). لا يتطلب التطبيق إنشاء حساب؛ يتم استخدام الكاميرا والموقع فقط للميزات الموضحة في التطبيق وعلى App Store.
+لا يتطلب إنشاء حساب. نحن لا نجمع بيانات التحليلات، أو معرفات الإعلانات، أو البيانات الصحية الشخصية في هذا التطبيق. يتم دمج المحتوى للعمل بدون إنترنت؛ نحن لا ندير خوادم خاصة بنا لأدلتك. يتم استخدام الموقع فقط عند فتح أداة تحديد الموقع بدون إنترنت (Offline Position)، لقراءة الإحداثيات من خدمات النظام — ولا يتم إرسالها إلينا. تُستخدم الكاميرا فقط لإشارة مصباح الطوارئ (SOS) في قسم الأدوات (Tools) — وليس لتحميل الصور إلينا. للأسئلة: [lesterliu6@foxmail.com](mailto:lesterliu6@foxmail.com)
 
 </div>
 
@@ -34,19 +18,11 @@ The Manual هو تطبيق مرجعي للطوارئ يعمل بدون إنتر�
 
 <div dir="rtl" align="right">
 
-# پشتیبانی The Manual
+# حریم خصوصی The Manual
 
-The Manual یک برنامه مرجع اضطراری آفلاین برای iPhone و iPad است.
+برنامه The Manual کاملاً روی دستگاه شما اجرا می‌شود.
 
-## تماس با ما
-برای سؤالات، گزارش اشکالات یا بازخورد، ایمیل بزنید:
-[lesterliu6@foxmail.com](mailto:lesterliu6@foxmail.com)
-
-## اطلاعات پزشکی
-این برنامه شامل موضوعات کمک‌های اولیه و ایمنی است، اما جایگزینی برای مشاوره پزشکی حرفه‌ای نیست. منابع معتبر و سلب مسئولیت کامل در داخل برنامه در بخش تنظیمات ← سلب مسئولیت پزشکی و منابع (Settings → Medical disclaimer & sources) پیوند داده شده‌اند.
-
-## حریم خصوصی
-به اطلاعات حریم خصوصی (خلاصه) مراجعه کنید. این برنامه نیازی به حساب کاربری ندارد؛ از دوربین و موقعیت مکانی فقط برای ویژگی‌های توضیح داده شده در برنامه و App Store استفاده می‌شود.
+هیچ حسابی مورد نیاز نیست. ما در این برنامه داده‌های تحلیلی، شناسه‌های تبلیغاتی یا داده‌های سلامت شخصی را جمع‌آوری نمی‌کنیم. محتوا به صورت آفلاین بسته‌بندی شده است؛ ما هیچ سرور اختصاصی برای راهنماهای شما نداریم. از موقعیت مکانی فقط زمانی استفاده می‌شود که ابزار موقعیت‌یابی آفلاین (Offline Position) را باز کنید، تا مختصات از خدمات سیستم خوانده شود — و این اطلاعات برای ما ارسال نمی‌گردد. از دوربین فقط برای سیگنال چراغ‌قوه SOS در بخش ابزارها (Tools) استفاده می‌شود — نه برای آپلود عکس برای ما. برای سؤالات: [lesterliu6@foxmail.com](mailto:lesterliu6@foxmail.com)
 
 </div>
 
@@ -54,22 +30,10 @@ The Manual یک برنامه مرجع اضطراری آفلاین برای iPhon
 
 <div dir="rtl" align="right">
 
-# תמיכה - The Manual
+# פרטיות - The Manual
 
-The Manual היא אפליקציית עזר לשעת חירום ללא צורך באינטרנט עבור iPhone ו-iPad.
+The Manual פועל במלואו על המכשיר שלך.
 
-## יצירת קשר
-לשאלות, דיווח על תקלות או משוב, שלחו דוא"ל לכתובת:
-[lesterliu6@foxmail.com](mailto:lesterliu6@foxmail.com)
-
-## מידע רפואי
-האפליקציה כוללת נושאי עזרה ראשונה ובטיחות. היא אינה מהווה תחליף לייעוץ רפואי מקצועי. מקורות מוסמכים והצהרת פטור מאחריות מלאה מקושרים בתוך האפליקציה תחת הגדרות ← פטור מאחריות רפואית ומקורות (Settings → Medical disclaimer & sources).
-
-## פרטיות
-ראו מידע על פרטיות (תקציר). האפליקציה אינה דורשת חשבון; השימוש במצלמה ובמיקום נעשה רק עבור התכונות המתוארות באפליקציה וב-App Store.
+אין צורך בחשבון. איננו אוספים נתוני ניתוח (אנליטיקס), מזהי פרסום או נתוני בריאות אישיים באפליקציה זו. התוכן מצורף מראש לשימוש לא מקוון; איננו מפעילים שרתים משלנו עבור המדריכים שלך. השימוש במיקום נעשה רק בעת פתיחת כלי המיקום הלא מקוון (Offline Position), כדי לקרוא קואורדינטות משירותי המערכת — המידע אינו נשלח אלינו. השימוש במצלמה נעשה רק עבור איתות פנס החירום (SOS) בכלים (Tools) — ולא כדי להעלות אלינו תמונות. לשאלות: [lesterliu6@foxmail.com](mailto:lesterliu6@foxmail.com)
 
 </div>
-
-<br>
-
-© The Manual.
